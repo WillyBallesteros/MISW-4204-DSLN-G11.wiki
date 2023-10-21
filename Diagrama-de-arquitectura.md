@@ -15,6 +15,6 @@ El funcionamiento del proceso de conversión de video, es el siguiente:
 <img width="608" alt="Screenshot 2023-10-21 at 16 21 57" src="https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/assets/124000087/ea4df56e-4343-44f6-a699-09631610da6b">
 
 ## Diagrama de información
-<img width="901" alt="Screenshot 2023-10-21 at 16 45 11" src="https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/assets/124000087/8ecbafc0-649c-4f0a-b567-d79163894313">
 
 ## Diagrama de despliegue
+<img width="901" alt="Screenshot 2023-10-21 at 16 45 11" src="https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/assets/124000087/8ecbafc0-649c-4f0a-b567-d79163894313">
