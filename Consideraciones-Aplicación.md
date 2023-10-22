@@ -19,7 +19,7 @@ Los usuarios deben poder seleccionar el formato de destino al realizar la conver
 
 ## Registro de Usuarios:
 * Los usuarios deben proporcionar un nombre de usuario y una dirección de correo electrónico para registrarse junto con una contraseña y su verificación.
-*La contraseña debe ser segura, contener mínimo un carácter en mayúscula, minúscula, numero y especial, y mínimo una longitud de 8 caracteres.
+* La contraseña debe ser segura, contener mínimo un carácter en mayúscula, minúscula, numero y especial, y mínimo una longitud de 8 caracteres.
 
 ## Inicio de Sesión:
 * Los usuarios registrados deben poder iniciar sesión en sus cuentas.
