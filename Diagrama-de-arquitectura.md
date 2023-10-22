@@ -10,7 +10,7 @@ El funcionamiento del proceso de conversión de video, es el siguiente:
 3. Cuando el microservidor ms_api recibe un mensaje en la cola RABBIT_EVENTS_QUEUE, busca la tarea asociada y actualiza su estado en la base de datos.
 
 ## Diagrama de contexto
-![Diagrama de caso de uso](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/assets/124000087/981488b7-f24c-4f5a-aa79-2a6ceece5782)
+<img width="400" alt="Screenshot 2023-10-21 at 16 21 57" src="https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/assets/124000087/981488b7-f24c-4f5a-aa79-2a6ceece5782">
 ## Diagrama funcional 
 <img width="608" alt="Screenshot 2023-10-21 at 16 21 57" src="https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/assets/124000087/ea4df56e-4343-44f6-a699-09631610da6b">
 
