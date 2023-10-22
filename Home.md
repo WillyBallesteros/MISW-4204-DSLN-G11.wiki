@@ -11,8 +11,7 @@
 
 ## Entrega 1
 * [Diagrama de arquitectura](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/wiki/Diagrama-de-arquitectura)
-* [Escenario y Pruebas de Estrés API REST y Batch](
-[Escenario y Pruebas de Estrés API REST y Batch.pdf](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13064674/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+* [Escenario y Pruebas de Estrés API REST y Batch]((https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13064674/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 )
 * [Consideraciones Aplicación](Consideraciones-Aplicación)
 * [Documentación Postman](https://documenter.getpostman.com/view/4940298/2s9YRCVqMR)
