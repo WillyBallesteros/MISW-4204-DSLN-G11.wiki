@@ -7,7 +7,7 @@ La aplicación debe ser gratuita para todos los usuarios de Internet.
 Los usuarios deben poder registrarse y crear una cuenta en el sistema.
 
 ## Conversión de Formatos.
-Los usuarios deben poder cambiar el formato de archivos multimedia de forma sencilla.
+Los usuarios deben poder cambiar el formato de archivos multimedia de forma sencilla, se permiten los siguientes formatos para origen y destino MP4, WEBM, AVI, MPEG or WMV
 
 ## Consulta de Archivos.
 Los usuarios deben tener acceso a un administrador para cargar y gestionar sus archivos.
