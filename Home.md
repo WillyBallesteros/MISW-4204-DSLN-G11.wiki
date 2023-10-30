@@ -19,5 +19,5 @@ Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Un
 
 ## Entrega 2
 * [Documento de arquitectura](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13199807/Arquitectura.conclusiones.y.consideraciones.pdf)
-* [Video entrega]()
+* [Video entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/EWMZBzjKF7lNuZ-O-4m7oFEBHx25avxZCAhPUGukjq8GQg?e=35rPfR)
 Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
