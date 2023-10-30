@@ -16,3 +16,8 @@
 * [Documentación Postman](https://documenter.getpostman.com/view/4940298/2s9YRCVqMR)
 * [Video entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/Ebn6EPUdw4ZKmBS_NAIms3cBo0OgeCf1Ha-aCkj53xQbHw?e=yqk1tF)
 Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
+
+## Entrega 2
+* [Documento de arquitectura](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13199807/Arquitectura.conclusiones.y.consideraciones.pdf)
+* [Video entrega]()
+Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
