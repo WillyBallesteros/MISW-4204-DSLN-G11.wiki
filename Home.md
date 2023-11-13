@@ -24,5 +24,5 @@ Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Un
 
 ## Entrega 3
 * [Arquitectura, conclusiones y consideraciones / Escenario y Pruebas de Estrés API REST y Batch](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13329885/Arquitectura.conclusiones.y.consideraciones.pdf)
-* [Video entrega]()
+* [Video entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/Efw3yi2ohM5DgMC3ljxl2NgB2nw57zyV98VCxpagSWeoFw?e=r4VHPq)
 Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
