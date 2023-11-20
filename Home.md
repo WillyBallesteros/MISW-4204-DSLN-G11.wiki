@@ -28,3 +28,13 @@ Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Un
 Nota: Este documento no tuvo ninguna modificación por lo cual lo pueden consultar en la entrega 1
 * [Video entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/Efw3yi2ohM5DgMC3ljxl2NgB2nw57zyV98VCxpagSWeoFw?e=r4VHPq)
 Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
+
+
+## Entrega 4
+* [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EeolnFHupqpKjo5daGK24V0BXSInFvzogo3D2GvVa8erFw?e=ofJtFT)
+* [Escenario y Pruebas de Estrés API REST y Batch](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13064674/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
+Nota: Este documento no tuvo ninguna modificación por lo cual lo pueden consultar en la entrega 1
+* [Video entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/Ef53qU_X6VFEgtGLbkNgod0BN7jSl3cJffVLfHygezqaiQ?e=JcM826)
+Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Universidad de los Andes.
+
+
