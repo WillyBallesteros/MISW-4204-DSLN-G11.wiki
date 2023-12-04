@@ -31,7 +31,7 @@ Nota: Para acceder al video, debe tener activa la sesión en office 365 de la Un
 
 
 ## Entrega 4
-* [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EeolnFHupqpKjo5daGK24V0BXSInFvzogo3D2GvVa8erFw?e=ofJtFT)
+* [Arquitectura, conclusiones y consideraciones](https://uniandes-my.sharepoint.com/:b:/g/personal/l_angelb_uniandes_edu_co/EQihSWxuO0RKmuZB6qvOqkIB2vCyPbqr4CKKlUu9PsOCbA?e=YpHJWh)
 * [Escenario y Pruebas de Estrés API REST y Batch](https://github.com/WillyBallesteros/MISW-4204-DSLN-G11/files/13064674/Escenario.y.Pruebas.de.Estres.API.REST.y.Batch.pdf)
 Nota: Este documento no tuvo ninguna modificación por lo cual lo pueden consultar en la entrega 1
 * [Video entrega](https://uniandes-my.sharepoint.com/:v:/g/personal/o_ramirezb_uniandes_edu_co/Ef4XoMLfXVpNhs9B66NKeXkBh_D5Pk1hW-b4ykwZdXFwVQ?e=ynMfKX)
